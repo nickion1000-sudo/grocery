@@ -81,7 +81,7 @@
 
 <script>
   // ---- light password gate (client-side; deters casual access, not real security) ----
-  var PW = String.fromCharCode(110,105,99,107,121,99,97,114,116); // "nickycart"
+  var PW = String.fromCharCode(110,105,99,107,121,99,97,114,116); // obfuscated; client-side gate only
   var UKEY='groc_unlock_v2';
   function unlock(){ document.getElementById('gate').classList.add('hide'); try{localStorage.setItem(UKEY,'1');}catch(e){} }
   if(localStorage.getItem(UKEY)==='1') unlock();
